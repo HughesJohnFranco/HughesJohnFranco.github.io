@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Traductor LSA — Proyecto</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <nav class="nav">
+        <div class="nav-brand">
+          <div class="nav-logo-dot"></div> JOHN FRANCO HUGHES
+        </div>
+
+        <div class="nav-links">
+          <a href="index.html#projects" class="nav-link back-link">← Volver</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1 class="hero-title">Traductor de Lengua de Señas Argentina</h1>
+      <p class="hero-subtitle">
+        Sistema de traducción de señas basado en Deep Learning secuencial y visión por computador utilizando TCN + LSTM + atención sobre landmarks extraídos con MediaPipe.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+
+      <div class="project-detail-card">
+
+        <h2>Demostración</h2>
+        <div class="video-frame">
+          <video controls>
+            <source src="video/lsa_video.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <h2>Descripción técnica</h2>
+        <p>
+          Este proyecto implementa un traductor de señas dinámicas basado en modelos temporales combinados.
+          Se utilizan <strong>landmarks de MediaPipe Holistic</strong> (cuerpo, manos y rostro), que luego se procesan
+          en ventanas temporales para clasificar secuencias en LSA.
+          Desarrollado desde cero: Extracción de puntos -> etiquetado -> construcción de dataset -> entrenamiento.
+        </p>
+
+        <h2>Stack tecnológico</h2>
+        <ul>
+          <li>Python, TensorFlow</li>
+          <li>MediaPipe Holistic</li>
+          <li>OpenCV</li>
+          <li>NumPy, scikit-learn</li>
+        </ul>
+
+        <h2>Resultados</h2>
+        <p>El sistema es capaz de traducir lengua de señas en tiempo real gracias a la visión por computadora y el modelo entrenado, en este caso solo lo entrené con 4 palabras, pero es posible añadir mas palabras.</p>
+
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 John Hughes — Portfolio personal
+  </footer>
+
+</body>
+</html>
